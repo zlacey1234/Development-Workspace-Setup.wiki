@@ -4,5 +4,3 @@
 ## Visual Studio Code (Code Editor)
 ### C++
 
-#### Prerequisities
-
